@@ -17,6 +17,7 @@ function registerHelp(register) {
   }
 
   register('codexHistory.openHelp', () => open(`${PROJECT_URL}#readme`));
+  register('codexHistory.openProject', () => open(PROJECT_URL));
   register('codexHistory.openWebsite', () => open(WEBSITE_URL));
   register('codexHistory.about', async () => {
     const action = await vscode.window.showInformationMessage(

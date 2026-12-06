@@ -2,7 +2,7 @@
   "name": "codex-history-lens-hkle",
   "displayName": "Codex History Lens",
   "description": "在 VS Code 中浏览本机 Codex 会话的完整聊天记录：消息、工具调用、思考过程与截图。",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "publisher": "hkle",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -163,6 +163,11 @@
         "icon": "$(cloud-download)"
       },
       {
+        "command": "codexHistory.openProject",
+        "title": "GitHub 项目主页",
+        "category": "Codex"
+      },
+      {
         "command": "codexHistory.openWebsite",
         "title": "访问官网",
         "category": "Codex",
@@ -318,6 +323,10 @@
         }
       ],
       "codexHistory.help": [
+        {
+          "command": "codexHistory.openProject",
+          "group": "1_help@2.5"
+        },
         {
           "command": "codexHistory.openHelp",
           "group": "1_help@1"
