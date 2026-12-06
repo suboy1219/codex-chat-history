@@ -163,6 +163,11 @@
         "icon": "$(cloud-download)"
       },
       {
+        "command": "codexHistory.openProject",
+        "title": "GitHub 项目主页",
+        "category": "Codex"
+      },
+      {
         "command": "codexHistory.openWebsite",
         "title": "访问官网",
         "category": "Codex",
@@ -318,6 +323,10 @@
         }
       ],
       "codexHistory.help": [
+        {
+          "command": "codexHistory.openProject",
+          "group": "1_help@2.5"
+        },
         {
           "command": "codexHistory.openHelp",
           "group": "1_help@1"
