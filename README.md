@@ -45,10 +45,10 @@ code --install-extension hkle.codex-history-lens-hkle
 方式一：在 VSIX 所在目录执行命令行安装。
 
 ```powershell
-code --install-extension .\dist\codex-history-lens-hkle-1.3.2.vsix
+code --install-extension .\dist\codex-history-lens-hkle-1.3.3.vsix
 ```
 
-方式二：VS Code 里打开「扩展」视图，点右上角 `...` → **从 VSIX 安装…**，选择 `dist\codex-history-lens-hkle-1.3.2.vsix`。
+方式二：VS Code 里打开「扩展」视图，点右上角 `...` → **从 VSIX 安装…**，选择 `dist\codex-history-lens-hkle-1.3.3.vsix`。
 
 安装后左侧活动栏会出现 **Codex 聊天** 图标；也可以按 `Ctrl+Shift+P` 执行 **Codex: 打开聊天记录**。
 
@@ -78,7 +78,7 @@ code --install-extension .\dist\codex-history-lens-hkle-1.3.2.vsix
 
 ## 帮助与更新
 
-点击历史会话侧栏工具栏的 **帮助（问号）**，可打开 **使用说明、检测更新、访问官网、关于 Codex History Lens**；也可以在命令面板中搜索对应的 **Codex** 命令。
+点击历史会话侧栏工具栏的 **帮助（问号）**，可打开 **使用说明、检测更新、GitHub 项目主页、访问官网、关于 Codex History Lens**；也可以在命令面板中搜索对应的 **Codex** 命令。
 
 检测更新仅在主动点击时联网，对比当前版本与本项目 GitHub 最新正式发布版；发现新版后可选择打开发布页下载 VSIX。无正式发布版、网络失败或请求受限时会显示提示。通过商店安装的扩展也可使用 VS Code 自带的扩展更新功能。
 

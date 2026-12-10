@@ -45,10 +45,10 @@ code --install-extension hkle.codex-history-lens-hkle
 From a terminal:
 
 ```powershell
-code --install-extension .\dist\codex-history-lens-hkle-1.3.2.vsix
+code --install-extension .\dist\codex-history-lens-hkle-1.3.3.vsix
 ```
 
-Or open the Extensions view in VS Code, click `...` in the top-right corner, choose **Install from VSIX...**, and select `dist\codex-history-lens-hkle-1.3.2.vsix`.
+Or open the Extensions view in VS Code, click `...` in the top-right corner, choose **Install from VSIX...**, and select `dist\codex-history-lens-hkle-1.3.3.vsix`.
 
 After installation, a **Codex 聊天** icon appears in the activity bar. You can also run **Codex: 打开聊天记录** from the Command Palette.
 
@@ -78,7 +78,7 @@ If the session is not in the data directory used by the Codex VS Code extension 
 
 ## Help and updates
 
-Click **Help** (the question mark) in the session sidebar toolbar for **User guide**, **Check for updates**, **Website**, and **About** (menu labels currently appear in Chinese). These commands are also available in the command palette under **Codex**.
+Click **Help** (the question mark) in the session sidebar toolbar for **User guide**, **Check for updates**, **GitHub project page**, **Website**, and **About** (menu labels currently appear in Chinese). These commands are also available in the command palette under **Codex**.
 
 Update checks run only when requested and compare the installed version with the latest stable GitHub release. If a newer version exists, you can open its release page to download the VSIX. Missing releases, network failures, and rate limits produce a message. Marketplace installations can also use VS Code's built-in extension updates.
 
