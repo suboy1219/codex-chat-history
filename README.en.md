@@ -1,6 +1,6 @@
 # Codex History Lens for VS Code
 
-Website: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
+**Project website:** [English](https://suboy1219.github.io/suboy/en/tools/codex-chat-history/) · [简体中文](https://suboy1219.github.io/suboy/tools/codex-chat-history/)
 
 English | [简体中文](README.md)
 
