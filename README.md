@@ -1,5 +1,7 @@
 # Codex History Lens（Codex 聊天记录）
 
+**Codex History Lens is a community VS Code extension for browsing, searching, exporting and resuming local Codex chat history, with multi-account switching.**
+
 官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
 
 [English](README.en.md) | 简体中文
