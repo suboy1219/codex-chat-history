@@ -2,7 +2,8 @@
 
 **Codex History Lens is a community VS Code extension for browsing, searching, exporting and resuming local Codex chat history, with multi-account switching.**
 
-官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
+**项目介绍 / Project website:** [简体中文](https://suboy1219.github.io/suboy/tools/codex-chat-history/) · [English](https://suboy1219.github.io/suboy/en/tools/codex-chat-history/)
+
 
 [English](README.en.md) | 简体中文
 
